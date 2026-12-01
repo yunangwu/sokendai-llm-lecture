@@ -1,0 +1,217 @@
+{
+  "dataset_info": {
+    "UltraData-Math-L1": {
+      "description": "",
+      "citation": "",
+      "homepage": "",
+      "license": "",
+      "features": {
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "meta": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      "builder_name": "parquet",
+      "dataset_name": "ultra_data-math",
+      "config_name": "UltraData-Math-L1",
+      "version": {
+        "version_str": "0.0.0",
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "splits": {
+        "train": {
+          "name": "train",
+          "num_bytes": 723982572578,
+          "num_examples": 86032552,
+          "dataset_name": null
+        }
+      },
+      "download_size": 366622518811,
+      "dataset_size": 723982572578
+    },
+    "UltraData-Math-L2-preview": {
+      "description": "",
+      "citation": "",
+      "homepage": "",
+      "license": "",
+      "features": {
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "quality_label": {
+          "dtype": "int64",
+          "_type": "Value"
+        }
+      },
+      "builder_name": "parquet",
+      "dataset_name": "ultra_data-math",
+      "config_name": "UltraData-Math-L2-preview",
+      "version": {
+        "version_str": "0.0.0",
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "splits": {
+        "train": {
+          "name": "train",
+          "num_bytes": 128317888041,
+          "num_examples": 13707851,
+          "dataset_name": null
+        }
+      },
+      "download_size": 63253565471,
+      "dataset_size": 128317888041
+    },
+    "UltraData-Math-L3-Conversation-Synthetic": {
+      "description": "",
+      "citation": "",
+      "homepage": "",
+      "license": "",
+      "features": {
+        "uid": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      "builder_name": "parquet",
+      "dataset_name": "ultra_data-math",
+      "config_name": "UltraData-Math-L3-Conversation-Synthetic",
+      "version": {
+        "version_str": "0.0.0",
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "splits": {
+        "train": {
+          "name": "train",
+          "num_bytes": 63996373757,
+          "num_examples": 16881040,
+          "dataset_name": null
+        }
+      },
+      "download_size": 30795242758,
+      "dataset_size": 63996373757
+    },
+    "UltraData-Math-L3-Multi-Style-Synthetic": {
+      "description": "",
+      "citation": "",
+      "homepage": "",
+      "license": "",
+      "features": {
+        "uid": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      "builder_name": "parquet",
+      "dataset_name": "ultra_data-math",
+      "config_name": "UltraData-Math-L3-Multi-Style-Synthetic",
+      "version": {
+        "version_str": "0.0.0",
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "splits": {
+        "train": {
+          "name": "train",
+          "num_bytes": 58501326210,
+          "num_examples": 11445446,
+          "dataset_name": null
+        }
+      },
+      "download_size": 29461228717,
+      "dataset_size": 58501326210
+    },
+    "UltraData-Math-L3-QA-Synthetic": {
+      "description": "",
+      "citation": "",
+      "homepage": "",
+      "license": "",
+      "features": {
+        "uid": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      "builder_name": "parquet",
+      "dataset_name": "ultra_data-math",
+      "config_name": "UltraData-Math-L3-QA-Synthetic",
+      "version": {
+        "version_str": "0.0.0",
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "splits": {
+        "train": {
+          "name": "train",
+          "num_bytes": 67671146871,
+          "num_examples": 27113894,
+          "dataset_name": null
+        }
+      },
+      "download_size": 29798813878,
+      "dataset_size": 67671146871
+    },
+    "UltraData-Math-L3-Textbook-Exercise-Synthetic": {
+      "description": "",
+      "citation": "",
+      "homepage": "",
+      "license": "",
+      "features": {
+        "uid": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      "builder_name": "parquet",
+      "dataset_name": "ultra_data-math",
+      "config_name": "UltraData-Math-L3-Textbook-Exercise-Synthetic",
+      "version": {
+        "version_str": "0.0.0",
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "splits": {
+        "train": {
+          "name": "train",
+          "num_bytes": 73909156400,
+          "num_examples": 26005670,
+          "dataset_name": null
+        }
+      },
+      "download_size": 32481489598,
+      "dataset_size": 73909156400
+    }
+  },
+  "pending": [],
+  "failed": [],
+  "partial": false
+}

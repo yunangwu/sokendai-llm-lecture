@@ -1,0 +1,50 @@
+{
+  "dataset": "openbmb/UltraData-Math",
+  "source": "https://datasets-server.huggingface.co/rows (split=train, first N rows)",
+  "fetched_at": "2026-12-01T06:10:59+00:00",
+  "rows_per_config": 200,
+  "configs": [
+    {
+      "config": "UltraData-Math-L3-QA-Synthetic",
+      "rows": 200,
+      "offset_start": 0,
+      "truncated_rows": 0,
+      "file": "data/samples/UltraData-Math-L3-QA-Synthetic.jsonl"
+    },
+    {
+      "config": "UltraData-Math-L3-Conversation-Synthetic",
+      "rows": 200,
+      "offset_start": 0,
+      "truncated_rows": 0,
+      "file": "data/samples/UltraData-Math-L3-Conversation-Synthetic.jsonl"
+    },
+    {
+      "config": "UltraData-Math-L3-Multi-Style-Synthetic",
+      "rows": 200,
+      "offset_start": 0,
+      "truncated_rows": 0,
+      "file": "data/samples/UltraData-Math-L3-Multi-Style-Synthetic.jsonl"
+    },
+    {
+      "config": "UltraData-Math-L3-Textbook-Exercise-Synthetic",
+      "rows": 200,
+      "offset_start": 0,
+      "truncated_rows": 0,
+      "file": "data/samples/UltraData-Math-L3-Textbook-Exercise-Synthetic.jsonl"
+    },
+    {
+      "config": "UltraData-Math-L2-preview",
+      "rows": 200,
+      "offset_start": 0,
+      "truncated_rows": 0,
+      "file": "data/samples/UltraData-Math-L2-preview.jsonl"
+    },
+    {
+      "config": "UltraData-Math-L1",
+      "rows": 200,
+      "offset_start": 0,
+      "truncated_rows": 0,
+      "file": "data/samples/UltraData-Math-L1.jsonl"
+    }
+  ]
+}
