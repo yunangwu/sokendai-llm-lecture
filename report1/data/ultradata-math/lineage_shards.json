@@ -1,0 +1,5 @@
+{
+ "L1": "data/UltraData-Math-L1/CC-MAIN-2019-35/UltraData-Math-L1-CC-MAIN-2019-35-part-0010-of-15.parquet",
+ "L2": "data/UltraData-Math-L2-preview/UltraData-Math-L2-part-00108-of-00138.parquet",
+ "L3-QA": "data/UltraData-Math-L3/QA-Synthetic/UltraData-Math-L3-QA-Synthetic-part-0002-of-50.parquet"
+}

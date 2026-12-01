@@ -1,0 +1,117 @@
+{
+  "shards": {
+    "L1": "data/UltraData-Math-L1/CC-MAIN-2019-35/UltraData-Math-L1-CC-MAIN-2019-35-part-0010-of-15.parquet",
+    "L2": "data/UltraData-Math-L2-preview/UltraData-Math-L2-part-00108-of-00138.parquet",
+    "L3-QA": "data/UltraData-Math-L3/QA-Synthetic/UltraData-Math-L3-QA-Synthetic-part-0002-of-50.parquet"
+  },
+  "params": {
+    "K": 5,
+    "MOD": 8,
+    "MAX_DF": 20,
+    "MIN_SHARED": 3,
+    "l3_limit": 100000
+  },
+  "test0_ids": {
+    "l1_rows": 51340,
+    "l1_nonempty_record_ids": 0,
+    "l3_uids_checked": 100000,
+    "uid_equals_record_id": 0
+  },
+  "test1_l2_in_l1": {
+    "n_l1_shard": 51340,
+    "n_l2_shard": 100000,
+    "expected_if_l2_random_subset_of_l1": 59.7,
+    "exact_ws_normalised": 58,
+    "dup_rate_within_l2_ws_normalised": 0.00131,
+    "exact_alnum_normalised": 71,
+    "dup_rate_within_l2_alnum_normalised": 0.00132
+  },
+  "test2_l3_fuzzy": {
+    "index_shingles": 25478756,
+    "best_containment_hist": {
+      "edges": [
+        0.0,
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95,
+        1.0
+      ],
+      "counts": [
+        68581,
+        26553,
+        4050,
+        565,
+        173,
+        55,
+        14,
+        3,
+        3,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "n_l3": 100000,
+    "pairs_min_shared": 10279,
+    "matches_at_0.1": {
+      "L2": 1241,
+      "L1": 344
+    },
+    "matches_at_0.2": {
+      "L2": 96,
+      "L1": 18
+    },
+    "matches_at_0.3": {
+      "L2": 10
+    },
+    "matches_at_0.5": {
+      "L2": 1
+    }
+  },
+  "test2b_number_check": {
+    "rule": ">=max(4, half) of L3 numbers within 2*len(L3)+500 chars of source",
+    "candidates": 10279,
+    "derived": 810,
+    "derived_by_tier": {
+      "L2": 403,
+      "L1": 407
+    },
+    "null_baseline_derived": 373,
+    "derived_by_shared_shingles": {
+      "3": 508,
+      "4": 182,
+      "5": 65,
+      "6": 27,
+      "7": 7,
+      "8": 4,
+      "9": 2,
+      "10": 15
+    },
+    "l3_rate_derived_from_this_l2_shard": 0.00403,
+    "extrapolated_share_of_l3qa_verbatim_from_l2": 0.5524
+  }
+}

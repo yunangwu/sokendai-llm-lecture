@@ -1,0 +1,22 @@
+l3_row,ref_tier,ref_row,verdict,note
+24224,L2,2515,derived,2015 AMC 10B Problem 19 restated verbatim (answer choices identical)
+18338,L2,34084,derived,"Backgammon 'Probability of winning the running game' table copied from Keeler & Spencer (1975)"
+52749,L2,59708,derived,"OpenStax 8.3 freight-train problem (0.350 m wheels, 0.250 rad/s^2, 200 rev) verbatim"
+95717,L2,79255,derived,Cardigan type A/B linear-programming problem (Rs 360 / Rs 120) verbatim
+37800,L2,27794,derived,"OpenStax 10.6 disk-hits-stick example (50.0 g, 30.0 m/s, 1.20 m, 2.00 kg)"
+92748,L2,85692,derived,Q&A-site question on f(f(x))=exp(x)-1 turned into a proof problem
+47950,L2,4101,derived,Box-and-whisker lesson: Shanda's 100 m dash times reused
+78158,L2,91657,derived,Freqtrade edge-positioning table (AGI/BTC ... VIA/BTC) reformatted as markdown
+8500,L2,7030,likely,Grouped frequency table (3.5-7.5 ... 15.5-19.5) reused in new story
+18284,L2,56035,likely,Boston Housing attribute description used as problem setup
+92120,L2,3861,unclear,Shares a standard normal z-table; table is generic
+41075,L2,62046,unclear,Same mixed-effects regression topic; some variance numbers shared
+47219,L2,3278,false,Numbers match a 1..150 numbered list
+5793,L2,3278,false,Numbers match a 1..150 numbered list
+61278,L2,12496,false,Numbers are matrix subscripts C_{12} etc.
+31568,L1,47903,false,Whole calculus textbook PDF; numbers coincide
+72666,L1,47903,false,Whole calculus textbook PDF; numbers coincide
+9185,L1,45463,false,Whole college-algebra textbook; numbers coincide
+87898,L1,50679,false,Cisco exam dump page
+38652,L2,80055,false,ODE-optimisation docs; unrelated projectile problem
+39246,L2,18990,false,Same MCQ genre; numbers belong to other questions

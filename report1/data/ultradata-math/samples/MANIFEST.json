@@ -9,42 +9,42 @@
       "rows": 200,
       "offset_start": 0,
       "truncated_rows": 0,
-      "file": "data/samples/UltraData-Math-L3-QA-Synthetic.jsonl"
+      "file": "data/ultradata-math/samples/UltraData-Math-L3-QA-Synthetic.jsonl"
     },
     {
       "config": "UltraData-Math-L3-Conversation-Synthetic",
       "rows": 200,
       "offset_start": 0,
       "truncated_rows": 0,
-      "file": "data/samples/UltraData-Math-L3-Conversation-Synthetic.jsonl"
+      "file": "data/ultradata-math/samples/UltraData-Math-L3-Conversation-Synthetic.jsonl"
     },
     {
       "config": "UltraData-Math-L3-Multi-Style-Synthetic",
       "rows": 200,
       "offset_start": 0,
       "truncated_rows": 0,
-      "file": "data/samples/UltraData-Math-L3-Multi-Style-Synthetic.jsonl"
+      "file": "data/ultradata-math/samples/UltraData-Math-L3-Multi-Style-Synthetic.jsonl"
     },
     {
       "config": "UltraData-Math-L3-Textbook-Exercise-Synthetic",
       "rows": 200,
       "offset_start": 0,
       "truncated_rows": 0,
-      "file": "data/samples/UltraData-Math-L3-Textbook-Exercise-Synthetic.jsonl"
+      "file": "data/ultradata-math/samples/UltraData-Math-L3-Textbook-Exercise-Synthetic.jsonl"
     },
     {
       "config": "UltraData-Math-L2-preview",
       "rows": 200,
       "offset_start": 0,
       "truncated_rows": 0,
-      "file": "data/samples/UltraData-Math-L2-preview.jsonl"
+      "file": "data/ultradata-math/samples/UltraData-Math-L2-preview.jsonl"
     },
     {
       "config": "UltraData-Math-L1",
       "rows": 200,
       "offset_start": 0,
       "truncated_rows": 0,
-      "file": "data/samples/UltraData-Math-L1.jsonl"
+      "file": "data/ultradata-math/samples/UltraData-Math-L1.jsonl"
     }
   ]
 }

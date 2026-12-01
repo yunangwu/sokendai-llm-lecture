@@ -1,0 +1,98 @@
+{
+  "dataset_info": {
+    "default": {
+      "description": "",
+      "citation": "",
+      "homepage": "",
+      "license": "",
+      "features": {
+        "synth_id": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "language": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "exercise": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "model": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "query": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "query_seed_url": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "query_seed_text": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "additional_seed_url": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "seed_license": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "constraints": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "script": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "synthetic_reasoning": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "synthetic_answer": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "words": {
+          "dtype": "int64",
+          "_type": "Value"
+        }
+      },
+      "builder_name": "parquet",
+      "dataset_name": "synth",
+      "config_name": "default",
+      "version": {
+        "version_str": "0.0.0",
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "splits": {
+        "train": {
+          "name": "train",
+          "num_bytes": 5708498762,
+          "num_examples": 1089584,
+          "shard_lengths": [
+            154674,
+            155736,
+            155911,
+            155794,
+            155828,
+            155709,
+            155932
+          ],
+          "dataset_name": "synth"
+        }
+      },
+      "dataset_size": 5708498762
+    }
+  },
+  "pending": [],
+  "failed": [],
+  "partial": true
+}

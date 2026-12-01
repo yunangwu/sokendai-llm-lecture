@@ -1,0 +1,513 @@
+{
+    "num_examples": 1089584,
+    "statistics": [
+        {
+            "column_name": "additional_seed_url",
+            "column_type": "string_text",
+            "column_statistics": {
+                "nan_count": 0,
+                "nan_proportion": 0.0,
+                "min": 0,
+                "max": 636,
+                "mean": 46.10822,
+                "median": 44.0,
+                "std": 38.98565,
+                "histogram": {
+                    "hist": [
+                        1012529,
+                        65906,
+                        0,
+                        0,
+                        13,
+                        4768,
+                        5561,
+                        732,
+                        61,
+                        14
+                    ],
+                    "bin_edges": [
+                        0,
+                        64,
+                        128,
+                        192,
+                        256,
+                        320,
+                        384,
+                        448,
+                        512,
+                        576,
+                        636
+                    ]
+                }
+            }
+        },
+        {
+            "column_name": "constraints",
+            "column_type": "string_text",
+            "column_statistics": {
+                "nan_count": 0,
+                "nan_proportion": 0.0,
+                "min": 0,
+                "max": 34229,
+                "mean": 107.62677,
+                "median": 0.0,
+                "std": 1233.88949,
+                "histogram": {
+                    "hist": [
+                        1080554,
+                        2136,
+                        2000,
+                        1723,
+                        1345,
+                        837,
+                        508,
+                        287,
+                        165,
+                        29
+                    ],
+                    "bin_edges": [
+                        0,
+                        3423,
+                        6846,
+                        10269,
+                        13692,
+                        17115,
+                        20538,
+                        23961,
+                        27384,
+                        30807,
+                        34229
+                    ]
+                }
+            }
+        },
+        {
+            "column_name": "exercise",
+            "column_type": "string_label",
+            "column_statistics": {
+                "nan_count": 0,
+                "nan_proportion": 0.0,
+                "no_label_count": 0,
+                "no_label_proportion": 0.0,
+                "n_unique": 9,
+                "frequencies": {
+                    "constrained writing": 18204,
+                    "creative writing": 9072,
+                    "rag": 11149,
+                    "math mcq": 10332,
+                    "mcq": 22535,
+                    "memorization": 987387,
+                    "math exercise": 17462,
+                    "editing": 8227,
+                    "cooking": 5216
+                }
+            }
+        },
+        {
+            "column_name": "language",
+            "column_type": "string_label",
+            "column_statistics": {
+                "nan_count": 1447,
+                "nan_proportion": 0.00133,
+                "no_label_count": 0,
+                "no_label_proportion": 0.0,
+                "n_unique": 35,
+                "frequencies": {
+                    "af": 1,
+                    "id": 2,
+                    "ga": 2,
+                    "sa": 1,
+                    "si": 1,
+                    "ro": 2,
+                    "nl": 17516,
+                    "ur": 1,
+                    "uk": 31,
+                    "pl": 34367,
+                    "la": 17395,
+                    "wuu": 1,
+                    "ko": 1,
+                    "ca": 1,
+                    "pt": 309,
+                    "fr": 34471,
+                    "da": 1,
+                    "en": 880522,
+                    "no": 4,
+                    "tr": 3,
+                    "bn": 2,
+                    "de": 34563,
+                    "it": 34307,
+                    "cs": 1,
+                    "ja": 2,
+                    "ar": 3,
+                    "el": 4,
+                    "he": 6,
+                    "ru": 6,
+                    "mr": 1,
+                    "zh": 5,
+                    "hi": 2,
+                    "sq": 1,
+                    "ml": 1,
+                    "es": 34601
+                }
+            }
+        },
+        {
+            "column_name": "model",
+            "column_type": "string_label",
+            "column_statistics": {
+                "nan_count": 0,
+                "nan_proportion": 0.0,
+                "no_label_count": 0,
+                "no_label_proportion": 0.0,
+                "n_unique": 9,
+                "frequencies": {
+                    "qwen-3-8b-rag": 11149,
+                    "qwen-3-8b-editing": 8227,
+                    "qwen-3-8b-memorization+seed rewriting with Qwen3": 5216,
+                    "qwen-3-8b-memorization": 987387,
+                    "qwen-3-8b-creative-writing": 9072,
+                    "qwen-3-8b-constrained-writing": 18204,
+                    "deepseek-prover-drafter+deepseek-prover-solving": 17462,
+                    "qwen-3-8b-mcq-math+deepseek-prover-8b-solving": 10332,
+                    "qwen-3-8b-mcq": 22535
+                }
+            }
+        },
+        {
+            "column_name": "query",
+            "column_type": "string_text",
+            "column_statistics": {
+                "nan_count": 0,
+                "nan_proportion": 0.0,
+                "min": 5,
+                "max": 18039,
+                "mean": 220.66956,
+                "median": 159.0,
+                "std": 251.02692,
+                "histogram": {
+                    "hist": [
+                        1086109,
+                        2677,
+                        579,
+                        145,
+                        47,
+                        13,
+                        6,
+                        5,
+                        1,
+                        2
+                    ],
+                    "bin_edges": [
+                        5,
+                        1809,
+                        3613,
+                        5417,
+                        7221,
+                        9025,
+                        10829,
+                        12633,
+                        14437,
+                        16241,
+                        18039
+                    ]
+                }
+            }
+        },
+        {
+            "column_name": "query_seed_text",
+            "column_type": "string_text",
+            "column_statistics": {
+                "nan_count": 0,
+                "nan_proportion": 0.0,
+                "min": 0,
+                "max": 25782,
+                "mean": 1099.88993,
+                "median": 709.0,
+                "std": 1167.14305,
+                "histogram": {
+                    "hist": [
+                        985526,
+                        89569,
+                        11858,
+                        1966,
+                        506,
+                        84,
+                        27,
+                        12,
+                        24,
+                        12
+                    ],
+                    "bin_edges": [
+                        0,
+                        2579,
+                        5158,
+                        7737,
+                        10316,
+                        12895,
+                        15474,
+                        18053,
+                        20632,
+                        23211,
+                        25782
+                    ]
+                }
+            }
+        },
+        {
+            "column_name": "query_seed_url",
+            "column_type": "string_text",
+            "column_statistics": {
+                "nan_count": 17462,
+                "nan_proportion": 0.01603,
+                "min": 21,
+                "max": 121,
+                "mean": 46.58861,
+                "median": 45.0,
+                "std": 9.85397,
+                "histogram": {
+                    "hist": [
+                        6072,
+                        404090,
+                        463854,
+                        133465,
+                        46316,
+                        14482,
+                        3173,
+                        461,
+                        200,
+                        9
+                    ],
+                    "bin_edges": [
+                        21,
+                        32,
+                        43,
+                        54,
+                        65,
+                        76,
+                        87,
+                        98,
+                        109,
+                        120,
+                        121
+                    ]
+                }
+            }
+        },
+        {
+            "column_name": "script",
+            "column_type": "string_text",
+            "column_statistics": {
+                "nan_count": 0,
+                "nan_proportion": 0.0,
+                "min": 0,
+                "max": 1644,
+                "mean": 3.03262,
+                "median": 0.0,
+                "std": 24.90656,
+                "histogram": {
+                    "hist": [
+                        1085566,
+                        3001,
+                        613,
+                        234,
+                        79,
+                        34,
+                        30,
+                        0,
+                        24,
+                        3
+                    ],
+                    "bin_edges": [
+                        0,
+                        165,
+                        330,
+                        495,
+                        660,
+                        825,
+                        990,
+                        1155,
+                        1320,
+                        1485,
+                        1644
+                    ]
+                }
+            }
+        },
+        {
+            "column_name": "seed_license",
+            "column_type": "string_label",
+            "column_statistics": {
+                "nan_count": 0,
+                "nan_proportion": 0.0,
+                "no_label_count": 0,
+                "no_label_proportion": 0.0,
+                "n_unique": 2,
+                "frequencies": {
+                    "CC0": 5903,
+                    "CC-By-SA (4.0)": 1083681
+                }
+            }
+        },
+        {
+            "column_name": "synth_id",
+            "column_type": "string_text",
+            "column_statistics": {
+                "nan_count": 0,
+                "nan_proportion": 0.0,
+                "min": 9,
+                "max": 37,
+                "mean": 28.05685,
+                "median": 28.0,
+                "std": 6.36409,
+                "histogram": {
+                    "hist": [
+                        8399,
+                        8003,
+                        12318,
+                        39110,
+                        327952,
+                        38066,
+                        208779,
+                        20831,
+                        311572,
+                        114554
+                    ],
+                    "bin_edges": [
+                        9,
+                        12,
+                        15,
+                        18,
+                        21,
+                        24,
+                        27,
+                        30,
+                        33,
+                        36,
+                        37
+                    ]
+                }
+            }
+        },
+        {
+            "column_name": "synthetic_answer",
+            "column_type": "string_text",
+            "column_statistics": {
+                "nan_count": 0,
+                "nan_proportion": 0.0,
+                "min": 0,
+                "max": 67675,
+                "mean": 1452.90734,
+                "median": 1415.0,
+                "std": 799.97008,
+                "histogram": {
+                    "hist": [
+                        1083735,
+                        5755,
+                        79,
+                        7,
+                        4,
+                        1,
+                        1,
+                        1,
+                        0,
+                        1
+                    ],
+                    "bin_edges": [
+                        0,
+                        6768,
+                        13536,
+                        20304,
+                        27072,
+                        33840,
+                        40608,
+                        47376,
+                        54144,
+                        60912,
+                        67675
+                    ]
+                }
+            }
+        },
+        {
+            "column_name": "synthetic_reasoning",
+            "column_type": "string_text",
+            "column_statistics": {
+                "nan_count": 0,
+                "nan_proportion": 0.0,
+                "min": 0,
+                "max": 20646,
+                "mean": 2076.74418,
+                "median": 2249.0,
+                "std": 1072.81364,
+                "histogram": {
+                    "hist": [
+                        451338,
+                        620235,
+                        16717,
+                        1086,
+                        150,
+                        31,
+                        14,
+                        3,
+                        6,
+                        4
+                    ],
+                    "bin_edges": [
+                        0,
+                        2065,
+                        4130,
+                        6195,
+                        8260,
+                        10325,
+                        12390,
+                        14455,
+                        16520,
+                        18585,
+                        20646
+                    ]
+                }
+            }
+        },
+        {
+            "column_name": "words",
+            "column_type": "int",
+            "column_statistics": {
+                "nan_count": 0,
+                "nan_proportion": 0.0,
+                "min": 8,
+                "max": 4044,
+                "mean": 515.06404,
+                "median": 521.0,
+                "std": 209.29005,
+                "histogram": {
+                    "hist": [
+                        290396,
+                        767543,
+                        22148,
+                        3434,
+                        2849,
+                        1978,
+                        902,
+                        291,
+                        29,
+                        14
+                    ],
+                    "bin_edges": [
+                        8,
+                        412,
+                        816,
+                        1220,
+                        1624,
+                        2028,
+                        2432,
+                        2836,
+                        3240,
+                        3644,
+                        4044
+                    ]
+                }
+            }
+        }
+    ],
+    "partial": true
+}
