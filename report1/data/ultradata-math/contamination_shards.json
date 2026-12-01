@@ -1,0 +1,10 @@
+{
+  "L3-QA-Synthetic-0024": "data/UltraData-Math-L3/QA-Synthetic/UltraData-Math-L3-QA-Synthetic-part-0024-of-50.parquet",
+  "L3-QA-Synthetic-0048": "data/UltraData-Math-L3/QA-Synthetic/UltraData-Math-L3-QA-Synthetic-part-0048-of-50.parquet",
+  "L3-Conversation-Synthetic-0002": "data/UltraData-Math-L3/Conversation-Synthetic/UltraData-Math-L3-Conversation-Synthetic-part-0002-of-50.parquet",
+  "L3-Conversation-Synthetic-0026": "data/UltraData-Math-L3/Conversation-Synthetic/UltraData-Math-L3-Conversation-Synthetic-part-0026-of-50.parquet",
+  "L3-Multi-Style-Synthetic-0016": "data/UltraData-Math-L3/Multi-Style-Synthetic/UltraData-Math-L3-Multi-Style-Synthetic-part-0016-of-50.parquet",
+  "L3-Multi-Style-Synthetic-0032": "data/UltraData-Math-L3/Multi-Style-Synthetic/UltraData-Math-L3-Multi-Style-Synthetic-part-0032-of-50.parquet",
+  "L3-Textbook-Exercise-Synthetic-0025": "data/UltraData-Math-L3/Textbook-Exercise-Synthetic/UltraData-Math-L3-Textbook-Exercise-Synthetic-part-0025-of-50.parquet",
+  "L3-Textbook-Exercise-Synthetic-0031": "data/UltraData-Math-L3/Textbook-Exercise-Synthetic/UltraData-Math-L3-Textbook-Exercise-Synthetic-part-0031-of-50.parquet"
+}

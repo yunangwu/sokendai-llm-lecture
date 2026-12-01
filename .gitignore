@@ -6,3 +6,6 @@ __pycache__/
 # large raw downloads (full parquet shards) stay local
 *.parquet
 report*/data/raw/
+# regenerable contamination intermediates (scan ~330 MB) and benchmark copies
+report1/results/contamination/scan/
+report1/data/benchmarks/
