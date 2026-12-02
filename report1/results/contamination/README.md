@@ -6,7 +6,7 @@ Is L3 written in benchmark style even where it doesn't copy?
 The card reports MATH500 +3.62 and GSM8K +3.34 and says nothing about
 decontamination. The L3 generators were Qwen2.5-72B, Qwen3-32B and GLM-4.5.
 
-Plan and rationale: [DESIGN.md](DESIGN.md). Everything below is rule-based and was run on
+Plan and rationale: [DESIGN.md](DESIGN.md). Step-by-step replication of the verbatim result: [REPLICATE.md](REPLICATE.md). Everything below is rule-based and was run on
 a CPU (no GPU, no API).
 
 ## Setup
@@ -155,4 +155,5 @@ Full feature table: [exp_c_format.csv](exp_c_format.csv).
 | `exp_b_review.md` | best local match per target item (≥ 0.7), side by side |
 | `exp_c_format.csv` | format feature rates per corpus |
 | `manual_labels.csv` | hand verdicts |
+| `REPLICATE.md` | commands to reproduce the verbatim-match numbers |
 | `scan/` | raw per-shard scan output (gitignored, ~340 MB; rerun `contamination_scan.py`) |
