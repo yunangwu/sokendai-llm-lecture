@@ -2,8 +2,14 @@
 
 This page shows how to reproduce the following claim:
 
-> We found no GSM8K test problems in our sample of about 4.7% of L3 (3.8M docs). On the same
-> sample, only 3 of the 500 MATH500 problems match.
+> A problem counts as matched when at least 50% of its word 13-grams (8-grams for problems under
+> 20 words) appear in a single document. In a sample of about 4.7% of L3 (3.8M docs), no GSM8K
+> test problems match, and only 7 of the 500 MATH500 problems do. Inspecting the matched
+> documents (with LLM assistance) shows that only 3 of the 7 are real leaks; the other 4 share
+> only generic phrasing.
+
+"4.7%" is 3,800,095 of the 81,446,050 docs in the four L3 configs
+(`data/ultradata-math/dataset_info.json`), from 9 of the 200 L3 shards.
 
 **Requirements:** CPU only (no GPU, no API), about 6 GB of disk, and about 15–30 minutes on a
 10-core laptop. The longest step is scanning the L1 and L2 shards.
