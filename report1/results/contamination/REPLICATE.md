@@ -27,7 +27,8 @@ and [`scripts/contam_common.py`](../../scripts/contam_common.py).
   is dropped as common phrasing.
 - **Match:** a problem *matches* a document when **at least 50%** of its n-grams appear in that
   document (`coverage >= 0.5`).
-- **Hand check:** every MATH500 / GSM8K-test match was then checked by hand
+- **Review:** every MATH500 / GSM8K-test match was then reviewed with an LLM agent
+  (Claude Opus 5.5), which read each matched document and assigned a verdict
   ([`manual_labels.csv`](manual_labels.csv)).
 
 ## Data
@@ -109,7 +110,7 @@ The document count, 3,800,095 L3 docs, is in `summary.json` under
 ## From 7 matches to 3
 
 The rule flags 7 MATH500 problems. Reading the matched documents (corpus/row pairs in
-`exp_a_strong.csv`) shows that 4 of them are false matches. They are short problems that share
+`exp_a_strong.csv`) with an LLM agent (Claude Opus 5.5) shows that 4 of them are false matches. They are short problems that share
 only generic 8-gram phrasing.
 
 | Problem | Verdict | Matched document |

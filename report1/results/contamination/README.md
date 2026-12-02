@@ -28,13 +28,14 @@ cores; the L1/L2 shards take longer because their docs are long) →
 ### A. Verbatim overlap (word 13-grams; 8-grams for questions < 20 tokens)
 
 A hit means **≥ 50 % of an item's n-grams appear in one doc**. Every test-set hit was
-checked by hand ([manual_labels.csv](manual_labels.csv)).
+reviewed with an LLM agent (Claude Opus 5.5), which read the matched document and
+assigned a verdict ([manual_labels.csv](manual_labels.csv)).
 
 | | L3 sample (3.80 M docs) | L2 shard (100k) | L1 shard (51k) |
 |---|---|---|---|
 | GSM8K test items hit | **0** | 1 (test-prep quiz) | 0 |
 | MATH500 items, raw hits | 7 | 5 | 0 |
-| MATH500 items, **confirmed by hand** | **3** (#345 verbatim in a dialogue, #270 via its 2007 AMC 12A source, #121 a common textbook equation) | **4–5** (AoPS / AMC / forum pages) | 0 |
+| MATH500 items, **confirmed on review** | **3** (#345 verbatim in a dialogue, #270 via its 2007 AMC 12A source, #121 a common textbook equation) | **4–5** (AoPS / AMC / forum pages) | 0 |
 
 Most raw L3 hits on MATH500 are false. They are 8-gram matches on generic wording,
 e.g. "the number of ways to arrange the letters of the word …" (the word ELLIPSE
@@ -78,8 +79,8 @@ Distinct items with a candidate at or above each local-overlap threshold, **real
 | GSM8K test | 82 vs 76 | 29 vs 29 | 13 vs 11 | 3 vs 3 | 0 vs 0 |
 | MATH500 | 16 vs 11 | 9 vs 4 | 5 vs 2 | 2 vs 0 | 2 vs 0 |
 
-**GSM8K:** real items do no better than chance at any threshold. I checked by hand the
-best match for each item at ≥ 0.7. All were problems on the same theme whose numbers
+**GSM8K:** real items do no better than chance at any threshold. The best match for each
+item at ≥ 0.7 was reviewed with an LLM agent (Claude Opus 5.5). All were problems on the same theme whose numbers
 happened to coincide (e.g. a temperature-change problem with different values). **There
 is no evidence of GSM8K paraphrases.**
 
@@ -154,6 +155,6 @@ Full feature table: [exp_c_format.csv](exp_c_format.csv).
 | `exp_b_local.csv` | paraphrase candidates with local overlap ≥ 0.5 (real + perturbed) |
 | `exp_b_review.md` | best local match per target item (≥ 0.7), side by side |
 | `exp_c_format.csv` | format feature rates per corpus |
-| `manual_labels.csv` | hand verdicts |
+| `manual_labels.csv` | review verdicts (assigned with an LLM agent, Claude Opus 5.5) |
 | `REPLICATE.md` | commands to reproduce the verbatim-match numbers |
 | `scan/` | raw per-shard scan output (gitignored, ~340 MB; rerun `contamination_scan.py`) |
